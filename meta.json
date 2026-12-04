@@ -1,0 +1,137 @@
+{
+ "id": "w083",
+ "repo": "hakushishikan",
+ "repository": "https://github.com/boku-kai/hakushishikan",
+ "title": "白氏詩巻",
+ "writer": "藤原行成",
+ "script": "行書",
+ "era": "平安",
+ "country": "日本",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [
+  {
+   "file": "images/01.jpg",
+   "thumb": "thumbs/01.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Bo_Juyi_Anthology.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Bo_Juyi_Anthology.jpg",
+   "width": 1147,
+   "height": 463,
+   "license": "Public domain",
+   "artist": "Fujiwara no Yukinari（972 – 1028）",
+   "credit": "Tokyo National Museum",
+   "description": "Part of the Poetic Anthology of Bo Juyi (白氏詩巻, Hakushi shikan) by Fujiwara no Yukinari. Collection of eight poems from volume 65 of the Poetic Anthology of Bo Juyi (Boshi, jap.: Hakushi) written on nine joined sheets. With a postscript by Yukinari and a colophon by Emperor Fushimi. One handscroll, i",
+   "date": "1018"
+  },
+  {
+   "file": "images/02.jpg",
+   "thumb": "thumbs/02.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Bo_Juyi_Anthology_Michikaze.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Bo_Juyi_Anthology_Michikaze.jpg",
+   "width": 556,
+   "height": 380,
+   "license": "Public domain",
+   "artist": "Ono no Michikaze",
+   "credit": "Twin Peaks: The Finest of Chinese and Japanese Calligraphy. Tokyo National Museum,206, Tokyo",
+   "description": "Poetic Anthology of Bo Juyi (三体白氏詩巻, Santai Hakushi shikan). Collection of poems by the Chinese poet Bo Juyi. Part of one scroll, ink on paper. 30.6cm x 239.6cm. Located at the Masaki Art Museum (正木美術館?), Tadaoka, Osaka, Japan.",
+   "date": "10th centurydate QS:P,+950-00-00T00:00:00Z/7"
+  },
+  {
+   "file": "images/03.jpg",
+   "thumb": "thumbs/03.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:%E7%99%BD%E6%B0%8F%E8%A9%A9%E5%B7%BB_%E8%97%A4%E5%8E%9F%E8%A1%8C%E6%88%90%E7%AD%86.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/b/ba/%E7%99%BD%E6%B0%8F%E8%A9%A9%E5%B7%BB_%E8%97%A4%E5%8E%9F%E8%A1%8C%E6%88%90%E7%AD%86.jpg",
+   "width": 3000,
+   "height": 1368,
+   "license": "Public domain",
+   "artist": "藤原行成",
+   "credit": "出典：ColBase（https://colbase.nich.go.jp/ ）",
+   "description": "白氏詩巻 藤原行成筆（東京国立博物館所蔵）",
+   "date": "1018"
+  },
+  {
+   "file": "images/04.jpg",
+   "thumb": "thumbs/04.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Bo_Juyi_Anthology_Yukinari.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Bo_Juyi_Anthology_Yukinari.jpg",
+   "width": 662,
+   "height": 209,
+   "license": "Public domain",
+   "artist": "Fujiwara no Yukinari（972 – 1028）",
+   "credit": "Masaki Art Museum",
+   "description": "Poetic Anthology of Bo Juyi (白氏詩巻, Hakushi shikan). Collection of poems by the Chinese poet Bo Juyi. Part of one scroll. Located at the Osaka Tadaoka Masaki Art MuseumMaskai Art Museum (正木美術館?), Tadaoka, Osaka, Japan.",
+   "date": "circa 1000date QS:P,+1000-00-00T00:00:00Z/9,P1480,Q5727902"
+  }
+ ],
+ "books": [
+  {
+   "dir": "ndl/1017892",
+   "title": "複製本 (1925 年)",
+   "year": 1925,
+   "source": "https://dl.ndl.go.jp/pid/1017892",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/1017892/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/1017892/images/060.jpg",
+     "thumb": "ndl/1017892/thumbs/060.jpg",
+     "frame": 60,
+     "original": "https://dl.ndl.go.jp/api/iiif/1017892/R0000060",
+     "width": 4043,
+     "height": 2531,
+     "rect": [
+      632,
+      480,
+      1232,
+      1584
+     ],
+     "rotate": -90
+    },
+    {
+     "file": "ndl/1017892/images/061.jpg",
+     "thumb": "ndl/1017892/thumbs/061.jpg",
+     "frame": 61,
+     "original": "https://dl.ndl.go.jp/api/iiif/1017892/R0000061",
+     "width": 4043,
+     "height": 2531,
+     "rect": [
+      650,
+      480,
+      1170,
+      1550
+     ],
+     "rotate": -90
+    }
+   ]
+  },
+  {
+   "dir": "ndl/1907743",
+   "title": "複製本 (1925 年)",
+   "year": 1925,
+   "source": "https://dl.ndl.go.jp/pid/1907743",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/1907743/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/1907743/images/056.jpg",
+     "thumb": "ndl/1907743/thumbs/056.jpg",
+     "frame": 56,
+     "original": "https://dl.ndl.go.jp/api/iiif/1907743/R0000056",
+     "width": 3880,
+     "height": 2714,
+     "rect": [
+      846,
+      532,
+      2156,
+      1748
+     ]
+    }
+   ]
+  }
+ ]
+}
